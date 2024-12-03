@@ -18,5 +18,5 @@ def part_two(inputs: list) -> int:
     return sum(1 for report in parse_input(inputs) if check_report(report, damper=True))
 
 
-def two(inputs):
+def solve(inputs):
     return part_one(inputs), part_two(inputs)

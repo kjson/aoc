@@ -1,5 +1,4 @@
 
-
 def get_lists(inputs: list) -> tuple:
     left = []
     right = []
@@ -38,5 +37,5 @@ def part_two(inputs: list) -> int:
 
     return total
 
-def one(inputs):
+def solve(inputs):
     return part_one(inputs), part_two(inputs)
