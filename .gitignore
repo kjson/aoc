@@ -7,3 +7,4 @@ zig-out/
 /2024/zig/main
 inputs/
 input*.txt
+.env
