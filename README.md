@@ -9,4 +9,5 @@ Advent of Code, organized as `<year>/<language>`.
 cd 2026/rust && cargo run -- 1
 cd 2026/zig  && zig run main.zig -- 1
 cd 2026/go   && go run . 1
+cd 2026/python && python3 main.py 1
 ```
