@@ -1,7 +1,7 @@
 import os
 import requests
 
-from solutions import one, two, three
+from solutions import one, two, three, four
 
 class ProblemInput:
     def __init__(self, year, day):
@@ -38,10 +38,10 @@ class ProblemInput:
 
 def main():
     solutions = [
-        one.solve(ProblemInput(2024, 1).data),
-        two.solve(ProblemInput(2024, 2).data),
-        three.solve(ProblemInput(2024, 3).data),
-        # four.solve(ProblemInput(2024, 4).data),
+        # one.solve(ProblemInput(2024, 1).data),
+        # two.solve(ProblemInput(2024, 2).data),
+        # three.solve(ProblemInput(2024, 3).data),
+        four.solve(ProblemInput(2024, 4).data),
     ]
 
     for i, (part_one, part_two) in enumerate(solutions, start=1):
