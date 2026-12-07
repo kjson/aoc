@@ -23,16 +23,17 @@ func day06Part1(input string) any {
 
 	// find 4 corners of graph
 	corners := []int{}
+	distance := map[int]int{}
 	for light, nbrs := range neighbors {
 		if len(nbrs) == 2 {
 			corners = append(corners, light)
+			distance[light] = 0
 		}
 	}
 
 	queue := corners
 
 	last := 0
-	distance := map[int]int{}
 
 	for len(queue) > 0 {
 		last = queue[0]
